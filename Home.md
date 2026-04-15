@@ -1,6 +1,6 @@
 # MoeKoe Music Wiki
 
-MoeKoe Music 是一款现代化的酷狗第三方客户端，主打开源、简洁、高颜值的跨平台音乐体验。这个 Wiki 依据 `D:\my\MoeKoeMusicWeb\docs` 中的文档内容整理，便于在 GitHub Wiki 中直接查阅。
+MoeKoe Music 是一款现代化的酷狗第三方客户端，主打开源、简洁、高颜值的跨平台音乐体验。官网地址：https://music.moekoe.cn/
 
 ## 快速入口
 
